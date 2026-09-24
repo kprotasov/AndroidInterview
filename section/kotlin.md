@@ -6,3 +6,4 @@
 - [Функции высшего порядка](/section/kotlin/higher-order-functions.md)
 - [Отличие sealed class от sealed interface](/section/kotlin/sealed-class-vs-interface.md)
 - [Ковариантность, контравариантность, инвариантность](/section/kotlin/variance.md)
+- [Базовые типы Kotlin: Any, Unit, Nothing](/section/kotlin/any-unit-nothing.md)
