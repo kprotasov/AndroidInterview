@@ -9,3 +9,4 @@
 - [Базовые типы Kotlin: Any, Unit, Nothing](/section/kotlin/any-unit-nothing.md)
 - [Generics и type erasure](/section/kotlin/generics.md)
 - [Коллекции, массивы, Comparable](/section/kotlin/collections.md)
+- [Исключения: checked / unchecked (Java и Kotlin)](/section/kotlin/exceptions.md)
