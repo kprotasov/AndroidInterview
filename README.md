@@ -6,3 +6,4 @@
 
 * [Android](/section/android.md)
 * [Java](/section/java.md)
+* [Архитектура](/section/architecture.md)
