@@ -21,9 +21,9 @@
 
 Наблюдение: **большинство объектов умирают молодыми**. Heap делят на поколения:
 
-![Generational heap (Oracle)](../../img/java-generational-gc.png)
+![Generational heap: Young (Eden, Survivor) и Old](../../img/java-generational-gc.png)
 
-*Схема: [Garbage Collector Implementation](https://docs.oracle.com/en/java/javase/17/gctuning/garbage-collector-implementation.html) — Oracle.*
+*Схема: [Java memory management](https://learn.microsoft.com/azure/spring-apps/basic-standard/concepts-for-java-memory-management) — Microsoft.*
 
 - **Young generation**  
   - **Eden** — сюда аллоцируют новые объекты.  
