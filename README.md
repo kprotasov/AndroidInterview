@@ -6,4 +6,5 @@
 
 * [Android](/section/android.md)
 * [Java](/section/java.md)
+* [Kotlin](/section/kotlin.md)
 * [Архитектура](/section/architecture.md)
