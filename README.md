@@ -8,3 +8,4 @@
 * [Java](/section/java.md)
 * [Kotlin](/section/kotlin.md)
 * [Архитектура](/section/architecture.md)
+* [Структуры данных](/section/data-structures.md)
