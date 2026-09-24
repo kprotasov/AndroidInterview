@@ -21,7 +21,7 @@
 
 Наблюдение: **большинство объектов умирают молодыми**. Heap делят на поколения:
 
-![Generational heap (Oracle)](/img/java-generational-gc.png)
+![Generational heap (Oracle)](../../img/java-generational-gc.png)
 
 *Схема: [Garbage Collector Implementation](https://docs.oracle.com/en/java/javase/17/gctuning/garbage-collector-implementation.html) — Oracle.*
 

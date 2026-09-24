@@ -10,7 +10,7 @@
 
 Ниже — путь **cold start**.
 
-![Cold start: этапы внутри процесса приложения](/img/android-cold-launch.png)
+![Cold start: этапы внутри процесса приложения](../../img/android-cold-launch.png)
 
 *Схема: [App startup time](https://developer.android.com/topic/performance/vitals/launch-time) — Android Developers.*
 

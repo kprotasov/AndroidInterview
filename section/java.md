@@ -3,3 +3,4 @@
 Вопросы по Java.
 
 - [Как работает сборка мусора (Garbage Collection)?](/section/java/garbage-collection.md)
+- [Устройство памяти в Java: стек, куча, потоки](/section/java/memory-stack-heap-threads.md)

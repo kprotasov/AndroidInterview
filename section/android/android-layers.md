@@ -4,7 +4,7 @@
 
 Android — это не одна программа, а **стопка слоёв** (software stack). Каждый слой опирается на нижний и предоставляет возможности верхнему. Приложение почти никогда не обращается к железу напрямую — запросы идут сверху вниз через API.
 
-![Стек Android (официальная схема)](/img/android-stack.png)
+![Стек Android (официальная схема)](../../img/android-stack.png)
 
 *Схема: [Platform architecture](https://developer.android.com/guide/platform) — Android Developers.*
 
