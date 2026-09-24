@@ -8,3 +8,4 @@
 - [Ковариантность, контравариантность, инвариантность](/section/kotlin/variance.md)
 - [Базовые типы Kotlin: Any, Unit, Nothing](/section/kotlin/any-unit-nothing.md)
 - [Generics и type erasure](/section/kotlin/generics.md)
+- [Коллекции, массивы, Comparable](/section/kotlin/collections.md)
