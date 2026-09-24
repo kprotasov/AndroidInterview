@@ -5,3 +5,4 @@
 - [Что такое лямбда](/section/kotlin/lambda.md)
 - [Функции высшего порядка](/section/kotlin/higher-order-functions.md)
 - [Отличие sealed class от sealed interface](/section/kotlin/sealed-class-vs-interface.md)
+- [Ковариантность, контравариантность, инвариантность](/section/kotlin/variance.md)
