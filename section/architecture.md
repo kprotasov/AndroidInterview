@@ -2,4 +2,4 @@
 
 Вопросы по архитектуре и проектированию.
 
-- [Агрегация и композиция](/section/architecture/aggregation-composition.md)
+- [Ассоциация, агрегация и композиция](/section/architecture/aggregation-composition.md)
